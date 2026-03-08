@@ -1,0 +1,17 @@
+C:\PRUEBAS\IntegralTest-solution\IntegralTest.Infrastructure\bin\Debug\net8.0\IntegralTest.Infrastructure.deps.json
+C:\PRUEBAS\IntegralTest-solution\IntegralTest.Infrastructure\bin\Debug\net8.0\IntegralTest.Infrastructure.runtimeconfig.json
+C:\PRUEBAS\IntegralTest-solution\IntegralTest.Infrastructure\bin\Debug\net8.0\IntegralTest.Infrastructure.dll
+C:\PRUEBAS\IntegralTest-solution\IntegralTest.Infrastructure\bin\Debug\net8.0\IntegralTest.Infrastructure.pdb
+C:\PRUEBAS\IntegralTest-solution\IntegralTest.Infrastructure\bin\Debug\net8.0\IntegralTest.Domain.dll
+C:\PRUEBAS\IntegralTest-solution\IntegralTest.Infrastructure\bin\Debug\net8.0\IntegralTest.Domain.pdb
+C:\PRUEBAS\IntegralTest-solution\IntegralTest.Infrastructure\obj\Debug\net8.0\IntegralTest.Infrastructure.csproj.AssemblyReference.cache
+C:\PRUEBAS\IntegralTest-solution\IntegralTest.Infrastructure\obj\Debug\net8.0\IntegralTest.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\PRUEBAS\IntegralTest-solution\IntegralTest.Infrastructure\obj\Debug\net8.0\IntegralTest.Infrastructure.AssemblyInfoInputs.cache
+C:\PRUEBAS\IntegralTest-solution\IntegralTest.Infrastructure\obj\Debug\net8.0\IntegralTest.Infrastructure.AssemblyInfo.cs
+C:\PRUEBAS\IntegralTest-solution\IntegralTest.Infrastructure\obj\Debug\net8.0\IntegralTest.Infrastructure.csproj.CoreCompileInputs.cache
+C:\PRUEBAS\IntegralTest-solution\IntegralTest.Infrastructure\obj\Debug\net8.0\Integral.92707C4F.Up2Date
+C:\PRUEBAS\IntegralTest-solution\IntegralTest.Infrastructure\obj\Debug\net8.0\IntegralTest.Infrastructure.dll
+C:\PRUEBAS\IntegralTest-solution\IntegralTest.Infrastructure\obj\Debug\net8.0\refint\IntegralTest.Infrastructure.dll
+C:\PRUEBAS\IntegralTest-solution\IntegralTest.Infrastructure\obj\Debug\net8.0\IntegralTest.Infrastructure.pdb
+C:\PRUEBAS\IntegralTest-solution\IntegralTest.Infrastructure\obj\Debug\net8.0\IntegralTest.Infrastructure.genruntimeconfig.cache
+C:\PRUEBAS\IntegralTest-solution\IntegralTest.Infrastructure\obj\Debug\net8.0\ref\IntegralTest.Infrastructure.dll

@@ -1,0 +1,11 @@
+C:\PRUEBAS\IntegralTest-solution\IntegralTest.Domain\bin\Debug\net8.0\IntegralTest.Domain.deps.json
+C:\PRUEBAS\IntegralTest-solution\IntegralTest.Domain\bin\Debug\net8.0\IntegralTest.Domain.dll
+C:\PRUEBAS\IntegralTest-solution\IntegralTest.Domain\bin\Debug\net8.0\IntegralTest.Domain.pdb
+C:\PRUEBAS\IntegralTest-solution\IntegralTest.Domain\obj\Debug\net8.0\IntegralTest.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\PRUEBAS\IntegralTest-solution\IntegralTest.Domain\obj\Debug\net8.0\IntegralTest.Domain.AssemblyInfoInputs.cache
+C:\PRUEBAS\IntegralTest-solution\IntegralTest.Domain\obj\Debug\net8.0\IntegralTest.Domain.AssemblyInfo.cs
+C:\PRUEBAS\IntegralTest-solution\IntegralTest.Domain\obj\Debug\net8.0\IntegralTest.Domain.csproj.CoreCompileInputs.cache
+C:\PRUEBAS\IntegralTest-solution\IntegralTest.Domain\obj\Debug\net8.0\IntegralTest.Domain.dll
+C:\PRUEBAS\IntegralTest-solution\IntegralTest.Domain\obj\Debug\net8.0\refint\IntegralTest.Domain.dll
+C:\PRUEBAS\IntegralTest-solution\IntegralTest.Domain\obj\Debug\net8.0\IntegralTest.Domain.pdb
+C:\PRUEBAS\IntegralTest-solution\IntegralTest.Domain\obj\Debug\net8.0\ref\IntegralTest.Domain.dll

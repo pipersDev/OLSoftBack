@@ -1,0 +1,70 @@
+﻿using IntegralTest.Domain.Entities;
+using IntegralTest.Infrastructure.Context;
+using IntegralTest.Infrastructure.Interfaces;
+using Microsoft.EntityFrameworkCore;
+
+namespace IntegralTest.Infrastructure.Repository
+{
+    public class IUserRepository: IUser
+    {
+        private readonly AppDbContext _context;
+        public IUserRepository(IUserRepository userRepository, AppDbContext ctx) 
+        { 
+            _context = ctx ?? throw new ArgumentNullException(nameof(ctx));
+        }
+
+        public Task<User> CreateUser(User user)
+        {
+            _context.Users.Add(user);
+            return _context.SaveChangesAsync().ContinueWith(t => user);
+        }
+
+        public Task<User> UpdateUser(int userId, User user)
+        {
+            try
+            {
+                _context.Entry(user).State = EntityState.Modified;
+                return _context.SaveChangesAsync().ContinueWith(t => user);
+            }
+            catch (DbUpdateConcurrencyException)
+            {
+                if (!UserExists(userId))
+                {
+                    throw new KeyNotFoundException($"User with ID {userId} not found.");
+                }
+                else
+                {
+                    throw;
+                }
+            }
+        }
+
+        private bool UserExists(int id)
+        {
+            return _context.Users.Any(e => e.UserId == id);
+        }
+
+        public Task<User> DeleteUser(int userId)
+        {
+            var user = _context.Users.Find(userId) ?? throw new KeyNotFoundException($"User with ID {userId} not found.");
+            _context.Users.Remove(user);
+            return _context.SaveChangesAsync().ContinueWith(t => user);
+        }
+
+        public Task<IEnumerable<User>> GetUserById(int userId)
+        {
+            var user = _context.Users.Where(u => u.UserId == userId).ToList();
+            if (user == null || user.Count == 0)
+            {
+                throw new KeyNotFoundException($"User with ID {userId} not found.");
+            }
+            return Task.FromResult(user.AsEnumerable());
+        }
+
+        public Task<IEnumerable<User>> GetUsers()
+        {
+            var users = _context.Users.ToList();
+            return Task.FromResult(users.AsEnumerable());
+        }
+    }
+}

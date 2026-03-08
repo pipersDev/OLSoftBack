@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../../../../../../../../PRUEBAS/IntegralTest-solution/IntegralTest.Application/IntegralTest.Application.csproj" />
+  <Project Path="../../../../../../../../PRUEBAS/IntegralTest-solution/IntegralTest.Domain/IntegralTest.Domain.csproj" />
+  <Project Path="../../../../../../../../PRUEBAS/IntegralTest-solution/IntegralTest.Infrastructure/IntegralTest.Infrastructure.csproj" />
+  <Project Path="../../../../../../../../PRUEBAS/IntegralTest-solution/IntegralTest.Web/IntegralTest.Web.csproj" />
+</Solution>
